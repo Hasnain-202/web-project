@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Panda</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images.png" alt="Logo">
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="signup.html">Sign up</a></li>
+            <li><a href="#">Contact</a></li>
+           
+        </ul>
+        <ul><li><a href="yourcart.html"><img src="cart.png" alt="cart"style height="50px" width="50px"></a></li></ul> 
+    </header>
+
+    <main>
+        <!-- Background images -->
+        <img src="home_img_left_foodpanda.webp" alt="Food" class="left-bg">
+        <img src="home_img_right_foodpanda.webp" alt="Food" class="right-bg">
+
+        <!-- Main content section -->
+        <div class="main-content">
+            <img src="images.png" alt="Logo">
+            <p>Find your favorite restaurants and get food delivered fast</p>
+            <input type="text" placeholder="Search for a restaurant">
+            <input type="text" placeholder="Enter your address">
+            <button id="find-food">Find Food</button>
+        </div>
+
+        <!-- Daily deals section -->
+        <div class="daily-deals">
+            <h2>Today's Special Deals</h2>
+            <div class="deals-container">
+                <div class="deal-item">
+                    <img src="b1g1.jpg" alt="Burger Deal">
+                    <h3 style="color: white;">Burger Combo</h3>
+                    <p style="color: white;">Get 2 burgers with fries and drinks for only $12.99</p>
+                    <button>Order Now</button>
+                </div>
+                <div class="deal-item">
+                    <img src="pizza.jpg" alt="Pizza Deal">
+                    <h3 style="color: white;">Family Pizza</h3>
+                    <p style="color: white;">Large pizza with 3 toppings for $15.99</p>
+                    <button>Order Now</button>
+                </div>
+                <div class="deal-item">
+                    <img src="chinese.jpg" alt="Sushi Deal">
+                    <h3 style="color: white;">Sushi Platter</h3>
+                    <p style="color: white;">24-piece sushi platter with miso soup for $18.99</p>
+                    <button>Order Now</button>
+                </div>
+            </div>
+        </div>
+        <div class="cuisines">
+            <h2>Cuisines</h2>
+
+            <div class="cuisine-wrapper">
+                <button class="arrow left" onclick="scrollLeftt()">❮</button>
+
+                <div class="cuisine-row" id="cuisineRow">
+                    <div class="cuisine-item">
+                        <img src="download.jfif">
+                        <h3>Pizza</h3>
+                    </div>
+                    <div class="cuisine-item">
+                        <img src="download (1).jfif">
+                        <h3>Biryani</h3>
+                    </div>
+                    <div class="cuisine-item">
+                        <img src="download (2).jfif">
+                        <h3>Dessert</h3>
+                    </div>
+                    <div class="cuisine-item">
+                        <img src="download (3).jfif">
+                        <h3>Desi</h3>
+                    </div>
+                    <div class="cuisine-item">
+                        <img src="download (4).jfif">
+                        <h3>Chinese</h3>
+                    </div>
+                    <div class="cuisine-item">
+                        <img src="images.jfif">
+                        <h3>Fast Food</h3>
+                    </div>
+
+                    <!-- ADD MORE to force scrolling -->
+                    <div class="cuisine-item">
+                        <img src="download.jfif">
+                        <h3>Burgers</h3>
+                    </div>
+                    <div class="cuisine-item">
+                        <img src="download (6).jfif">
+                        <h3>BBQ</h3>
+                    </div>
+                </div>
+
+                <button class="arrow right" onclick="scrollRight()">❯</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Food Delivery Service. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function scrollLeftt() {
+            document.getElementById("cuisineRow").scrollBy({
+                left: -200,
+                behavior: "smooth"
+            });
+            console.log("scroll left")
+        }
+
+        function scrollRight() {
+            document.getElementById("cuisineRow").scrollBy({
+                left: 200,
+                behavior: "smooth"
+            });
+            console.log("scroll right")
+        }
+    </script>
+</body>
+
+</html>
